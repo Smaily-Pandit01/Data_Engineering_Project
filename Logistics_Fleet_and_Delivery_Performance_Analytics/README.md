@@ -127,7 +127,7 @@ Created Four analytical tables to generate meaningful business insights :
 | `gold_driver_performance` | Deliveries, delays and distance for each driver |
 | `gold_vehicle_performance` | Deliveries, delays, breakdowns and load for each vehicle |
 
-# Pipeline Dependency Graph
+# 📈 Pipeline Dependency Graph
 
 The following image shows the pipeline graph and the dependencies between Bronze, Silver, and Gold datasets.
 
